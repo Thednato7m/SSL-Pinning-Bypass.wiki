@@ -1,6 +1,6 @@
 # **Welcome to the SSL-Pinning-Bypass wiki!**
 
-## Option A : Frida Script Templates (SSL Pinning Bypass)
+## Frida Script Templates (SSL Pinning Bypass)
 Since "Thick Clients" can be Desktop (Windows) or Mobile (Android), I have provided templates for both.
 
 ## Option A: Windows Thick Client (Native C++ / .NET)
